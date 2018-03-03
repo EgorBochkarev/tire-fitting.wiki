@@ -5,6 +5,7 @@ In another hand, fitting services can accept appropriate orders and resolve clie
 
 * [[Details|https://github.com/EgorBochkarev/tire-fitting/wiki/Details]]
 * [[Info|https://github.com/EgorBochkarev/tire-fitting/wiki/Info]]
+* [[How we work|https://github.com/EgorBochkarev/tire-fitting/wiki/How-we-work]]
 
 
 
