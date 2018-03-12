@@ -34,7 +34,7 @@ registration
 
 view_profile(view serving_staff, service_name, location)
 
-edit_profile(view serving_staff, service_name, location)
+edit_profile(edit serving_staff, service_name, location)
 
 delete_profile(?! if we decide to delete profiles in our application)
 
