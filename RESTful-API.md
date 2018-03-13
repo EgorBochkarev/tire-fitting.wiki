@@ -1,78 +1,78 @@
-## User:
+# User:
 
-# get all users
+## get all users
 
 GET /user
 
-# create user
+## create user
 
 POST /user
 
-# view_profile(view car_info, user_name)
+## view_profile(view car_info, user_name)
 
 GET /user/{user_id}
 
-# edit_profile(edit car_info, user_name)
+## edit_profile(edit car_info, user_name)
 
 PATCH /user/{user_id}
 
-# delete_profile(?! if we decide to delete profiles in our application)
+## delete_profile(?! if we decide to delete profiles in our application)
 
 DELETE /user/{user_id}
 
 
-## Order:
+# Order:
 
-# get orders:
+## get orders:
 
 GET /order
 
-# create_order:
+## create_order:
 
 POST /order
 
-# edit_order:
+## edit_order:
 
 PATCH /order/{order_id}
 
-# get order history:
+## get order history:
 
 GET /order/{order_id}
 
 
 
 
-## Service:
+# Service:
 
-# get all servises
+## get all servises
 
 GET /service
 
-# create_profile
+## create_profile
 
 POST /service
 
-# view_profile(view serving_staff, service_name, location)
+## view_profile(view serving_staff, service_name, location)
 
 GET /service/{service_id}
 
-# edit_profile(edit serving_staff, service_name, location)
+## edit_profile(edit serving_staff, service_name, location)
 
 PATCH /service/{service_id}
 
-# delete_profile(?! if we decide to delete profiles in our application)
+## delete_profile(?! if we decide to delete profiles in our application)
 
 DELETE /service/{service_id}
 
 
 
-## Status:
+# Status:
 
-# get_all
+## get_all
 
 GET /status
 
-# create_status
+## create_status
 
 POST /status
 
