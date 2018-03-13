@@ -1,80 +1,38 @@
 # User:
+`GET /user` - get all users
 
-## get all users
+`POST /user` - create user
 
-GET /user
+`GET /user/{user_id}` - get user
 
-## create user
+`PATCH /user/{user_id}` - update user
 
-POST /user
-
-## view_profile(view car_info, user_name)
-
-GET /user/{user_id}
-
-## edit_profile(edit car_info, user_name)
-
-PATCH /user/{user_id}
-
-## delete_profile(?! if we decide to delete profiles in our application)
-
-DELETE /user/{user_id}
-
+`DELETE /user/{user_id}` - delete user
 
 # Order:
 
-## get orders:
+`GET /order` - get all orders
 
-GET /order
+`POST /order` - create order
 
-## create_order:
+`GET /order/{order_id}` - get order
 
-POST /order
-
-## edit_order:
-
-PATCH /order/{order_id}
-
-## get order history:
-
-GET /order/{order_id}
-
-
-
+`PATCH /order/{order_id}` - update order
 
 # Service:
 
-## get all servises
+`GET /service` - get all services
 
-GET /service
+`POST /service` - create service
 
-## create_profile
+`GET /service/{service_id}` - get service
 
-POST /service
+`PATCH /service/{service_id}` - update service
 
-## view_profile(view serving_staff, service_name, location)
-
-GET /service/{service_id}
-
-## edit_profile(edit serving_staff, service_name, location)
-
-PATCH /service/{service_id}
-
-## delete_profile(?! if we decide to delete profiles in our application)
-
-DELETE /service/{service_id}
-
-
+`DELETE /service/{service_id}` - delete service
 
 # Status:
 
-## get_all
+`GET /status` - get all statuses
 
-GET /status
-
-## create_status
-
-POST /status
-
-
-
+`POST /status` - create status
