@@ -1,62 +1,58 @@
 User:
+get all users
+GET /user
 
 create_profile
-
-registration
+POST /user
 
 view_profile(view car_info, user_name)
+GET /user/{user_id}
 
 edit_profile(edit car_info, user_name)
+PATCH /user/{user_id}
 
 delete_profile(?! if we decide to delete profiles in our application)
+DELETE /user/{user_id}
 
 
 Order:
 
-create_order(implement by user)
+get orders:
+GET /order
 
-accept_order(implement by service)
+create_order:
+POST /order
 
-cancel_order(implement by user)
+edit_order:
+PATCH /order/{order_id}
 
-complete_order(implement by service)
-
-change_status(implement as a result of the work of the user and service)
-
-set_description(implement by user) 
-
+get order history:
+GET /order/{order_id}
 
 Service:
 
-create_profile
+get all servises
+GET /service
 
-registration
+create_profile
+POST /service
 
 view_profile(view serving_staff, service_name, location)
+GET /service/{service_id}
 
 edit_profile(edit serving_staff, service_name, location)
+PATCH /service/{service_id}
 
 delete_profile(?! if we decide to delete profiles in our application)
-
+DELETE /service/{service_id}
 
 Status:
 
+get_all
+GET /status
+
 create_status
-
-view_all
-
-delete_staus(?! if we decide to delete some status in our application)
-
-
-StatusHistory:
-
-view_all
-
-view_by_order(?!if we need it)
-
-view_by_status(?!if we need it)
-
-view_by_date(?!if we need it)
+POST /status
 
 
 
