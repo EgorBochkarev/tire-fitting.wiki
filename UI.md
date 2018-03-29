@@ -12,5 +12,9 @@
 
 * Open in browser [localhost:1841](http://localhost:1841)
 
+### Documentation:
+
+* [Official documentation](http://docs.sencha.com/extjs/6.5.3/index.html)
+
 
 
