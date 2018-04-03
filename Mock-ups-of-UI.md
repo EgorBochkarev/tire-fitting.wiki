@@ -1,6 +1,8 @@
 ## main(greating) page:
-* ### login:
-* login as User
-* login as Service
+* ### Login:
+* Login as User
+* Login as Service
 
-*###regestration:  
+* ### Regestration:
+* Create new User
+* Create new Service  
