@@ -1,3 +1,3 @@
 ## main(greating) page:## 
-* login
-regestration  
+* login* 
+* regestration*   
