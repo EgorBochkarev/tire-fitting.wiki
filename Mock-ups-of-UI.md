@@ -1,5 +1,5 @@
 ## 1. Main(greating) page
-### 1. Login:
+### 1. Login
 * Login as User
 * Login as Service
 
