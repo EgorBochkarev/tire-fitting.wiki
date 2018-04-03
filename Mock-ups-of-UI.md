@@ -10,14 +10,14 @@
 ***
 ## 2. User page
 ### 1. User workspase
-* Wiew profile(car info and user info)
+* View profile(car info and user info)
 * Edit profile(car info and user info)
 * Delete profile
 
 ### 2. Orders workspace
 * Create order(create and set description)
 * Edit description
-* Wiew order info(description; status; service name and rating)
+* View order info(description; status; service name and rating)
 * Cancel order
 
 ### 3. Sign out(go to main page)
@@ -26,13 +26,13 @@
 ***
 ## 3. Service page
 ### 1. Service workspace
-* Wiew profile(service info)
+* View profile(service info)
 * Edit profile(service info)
 * Delete profile
 
 ### 2. Orders workspace
-* Wiew available orders
-* Wiew order info(description; status; user name and location and car info)
+* View available orders
+* View order info(description; status; user name and location and car info)
 * Accept order
 * Сancel order acceptance
 * Complete order
