@@ -8,4 +8,18 @@
 * Create new Service
 
 ***
+## 2. User page:
+1. ### User workspase
+* Wiew profile(car_info and user_info)
+* Edit profile(car_info and user_info)
+* Delete profile
+
+2. ### Orders workspace
+* Create order(create and set description)
+* Edit description
+* Wiew order info
+* Cancel order
+
+***
+
   
